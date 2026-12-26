@@ -1,0 +1,8474 @@
+{
+  "scenario_name": "multiple_motorcycles_and_pedestrians",
+  "title": "08 - Multi-Actor Mixed Urban Intersection",
+  "source_type": "synthetic_demo",
+  "duration_sec": 10.0,
+  "fps": 10.0,
+  "width": 1280,
+  "height": 720,
+  "expected_risk": "Critical",
+  "expected_near_miss": true,
+  "naive_baseline_flagged": true,
+  "invalid_calibration": false,
+  "notes": "3 motorcycles + riders, 3 pedestrians, 1 car; includes 1 critical crossing conflict and safe background flow.",
+  "calibration": {
+    "image_points": [
+      [
+        160.0,
+        660.0
+      ],
+      [
+        1120.0,
+        660.0
+      ],
+      [
+        930.0,
+        260.0
+      ],
+      [
+        350.0,
+        260.0
+      ]
+    ],
+    "world_points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        24.0,
+        0.0
+      ],
+      [
+        24.0,
+        14.0
+      ],
+      [
+        0.0,
+        14.0
+      ]
+    ],
+    "crosswalk_px": [
+      [
+        588.0,
+        524.8
+      ],
+      [
+        692.0,
+        524.8
+      ],
+      [
+        680.0,
+        322.8
+      ],
+      [
+        600.0,
+        322.8
+      ]
+    ],
+    "crosswalk_world": [
+      [
+        10.5,
+        3.3
+      ],
+      [
+        13.5,
+        3.3
+      ],
+      [
+        13.5,
+        10.7
+      ],
+      [
+        10.5,
+        10.7
+      ]
+    ]
+  },
+  "frames": [
+    {
+      "frame_idx": 0,
+      "timestamp_sec": 0.0,
+      "detections": [
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            301.5,
+            463.98,
+            336.6,
+            550.38
+          ],
+          "world_xy": [
+            3.0,
+            2.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 1,
+      "timestamp_sec": 0.1,
+      "detections": [
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            303.75,
+            463.98,
+            338.85,
+            550.38
+          ],
+          "world_xy": [
+            3.0632,
+            2.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 2,
+      "timestamp_sec": 0.2,
+      "detections": [
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            306.01,
+            463.98,
+            341.11,
+            550.38
+          ],
+          "world_xy": [
+            3.1263,
+            2.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 3,
+      "timestamp_sec": 0.3,
+      "detections": [
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            308.26,
+            463.98,
+            343.36,
+            550.38
+          ],
+          "world_xy": [
+            3.1895,
+            2.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 4,
+      "timestamp_sec": 0.4,
+      "detections": [
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            310.51,
+            463.98,
+            345.61,
+            550.38
+          ],
+          "world_xy": [
+            3.2526,
+            2.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 5,
+      "timestamp_sec": 0.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            604.62,
+            463.98,
+            639.72,
+            550.38
+          ],
+          "world_xy": [
+            11.5,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            312.76,
+            463.98,
+            347.86,
+            550.38
+          ],
+          "world_xy": [
+            3.3158,
+            2.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 6,
+      "timestamp_sec": 0.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            604.71,
+            459.27,
+            639.81,
+            545.67
+          ],
+          "world_xy": [
+            11.5,
+            2.7262
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            315.02,
+            463.98,
+            350.12,
+            550.38
+          ],
+          "world_xy": [
+            3.3789,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            269.54,
+            372.46,
+            333.28,
+            427.1
+          ],
+          "world_xy": [
+            1.0,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            278.46,
+            362.62,
+            324.36,
+            419.45
+          ],
+          "world_xy": [
+            1.0,
+            6.4
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 7,
+      "timestamp_sec": 0.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            604.81,
+            454.6,
+            639.91,
+            541.0
+          ],
+          "world_xy": [
+            11.5,
+            2.8523
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            317.27,
+            463.98,
+            352.37,
+            550.38
+          ],
+          "world_xy": [
+            3.4421,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            286.95,
+            372.46,
+            350.7,
+            427.1
+          ],
+          "world_xy": [
+            1.5658,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            295.88,
+            362.62,
+            341.77,
+            419.45
+          ],
+          "world_xy": [
+            1.5658,
+            6.4
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 8,
+      "timestamp_sec": 0.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            604.9,
+            449.98,
+            640.0,
+            536.38
+          ],
+          "world_xy": [
+            11.5,
+            2.9785
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            319.52,
+            463.98,
+            354.62,
+            550.38
+          ],
+          "world_xy": [
+            3.5053,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            304.37,
+            372.46,
+            368.11,
+            427.1
+          ],
+          "world_xy": [
+            2.1316,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            313.29,
+            362.62,
+            359.19,
+            419.45
+          ],
+          "world_xy": [
+            2.1316,
+            6.4
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 9,
+      "timestamp_sec": 0.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            604.99,
+            445.41,
+            640.09,
+            531.81
+          ],
+          "world_xy": [
+            11.5,
+            3.1046
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            321.77,
+            463.98,
+            356.87,
+            550.38
+          ],
+          "world_xy": [
+            3.5684,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            321.78,
+            372.46,
+            385.53,
+            427.1
+          ],
+          "world_xy": [
+            2.6974,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            330.71,
+            362.62,
+            376.61,
+            419.45
+          ],
+          "world_xy": [
+            2.6974,
+            6.4
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 10,
+      "timestamp_sec": 1.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            605.08,
+            440.88,
+            640.18,
+            527.28
+          ],
+          "world_xy": [
+            11.5,
+            3.2308
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            324.02,
+            463.98,
+            359.12,
+            550.38
+          ],
+          "world_xy": [
+            3.6316,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            339.2,
+            372.46,
+            402.95,
+            427.1
+          ],
+          "world_xy": [
+            3.2632,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            348.12,
+            362.62,
+            394.02,
+            419.45
+          ],
+          "world_xy": [
+            3.2632,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            895.57,
+            317.66,
+            951.07,
+            365.23
+          ],
+          "world_xy": [
+            22.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            903.34,
+            309.1,
+            943.3,
+            358.57
+          ],
+          "world_xy": [
+            22.0,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 11,
+      "timestamp_sec": 1.1,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            605.17,
+            436.4,
+            640.27,
+            522.8
+          ],
+          "world_xy": [
+            11.5,
+            3.3569
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            326.28,
+            463.98,
+            361.38,
+            550.38
+          ],
+          "world_xy": [
+            3.6947,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            356.61,
+            372.46,
+            420.36,
+            427.1
+          ],
+          "world_xy": [
+            3.8289,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            365.54,
+            362.62,
+            411.44,
+            419.45
+          ],
+          "world_xy": [
+            3.8289,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            882.98,
+            317.66,
+            938.48,
+            365.23
+          ],
+          "world_xy": [
+            21.5556,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            890.75,
+            309.1,
+            930.71,
+            358.57
+          ],
+          "world_xy": [
+            21.5556,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 12,
+      "timestamp_sec": 1.2,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            605.25,
+            431.97,
+            640.35,
+            518.37
+          ],
+          "world_xy": [
+            11.5,
+            3.4831
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            328.53,
+            463.98,
+            363.63,
+            550.38
+          ],
+          "world_xy": [
+            3.7579,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            374.03,
+            372.46,
+            437.78,
+            427.1
+          ],
+          "world_xy": [
+            4.3947,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            382.95,
+            362.62,
+            428.85,
+            419.45
+          ],
+          "world_xy": [
+            4.3947,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            870.39,
+            317.66,
+            925.89,
+            365.23
+          ],
+          "world_xy": [
+            21.1111,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            878.16,
+            309.1,
+            918.12,
+            358.57
+          ],
+          "world_xy": [
+            21.1111,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 13,
+      "timestamp_sec": 1.3,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            605.4,
+            427.89,
+            640.38,
+            513.98
+          ],
+          "world_xy": [
+            11.5,
+            3.6092
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            330.78,
+            463.98,
+            365.88,
+            550.38
+          ],
+          "world_xy": [
+            3.8211,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            391.45,
+            372.46,
+            455.19,
+            427.1
+          ],
+          "world_xy": [
+            4.9605,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            400.37,
+            362.62,
+            446.27,
+            419.45
+          ],
+          "world_xy": [
+            4.9605,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            857.8,
+            317.66,
+            913.29,
+            365.23
+          ],
+          "world_xy": [
+            20.6667,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            865.57,
+            309.1,
+            905.52,
+            358.57
+          ],
+          "world_xy": [
+            20.6667,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 14,
+      "timestamp_sec": 1.4,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            605.62,
+            424.21,
+            640.33,
+            509.64
+          ],
+          "world_xy": [
+            11.5,
+            3.7354
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            333.03,
+            463.98,
+            368.13,
+            550.38
+          ],
+          "world_xy": [
+            3.8842,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            408.86,
+            372.46,
+            472.61,
+            427.1
+          ],
+          "world_xy": [
+            5.5263,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            417.79,
+            362.62,
+            463.68,
+            419.45
+          ],
+          "world_xy": [
+            5.5263,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            845.2,
+            317.66,
+            900.7,
+            365.23
+          ],
+          "world_xy": [
+            20.2222,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            852.97,
+            309.1,
+            892.93,
+            358.57
+          ],
+          "world_xy": [
+            20.2222,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 15,
+      "timestamp_sec": 1.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            605.84,
+            420.56,
+            640.28,
+            505.34
+          ],
+          "world_xy": [
+            11.5,
+            3.8615
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            335.29,
+            463.98,
+            370.39,
+            550.38
+          ],
+          "world_xy": [
+            3.9474,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            426.28,
+            372.46,
+            490.02,
+            427.1
+          ],
+          "world_xy": [
+            6.0921,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            435.2,
+            362.62,
+            481.1,
+            419.45
+          ],
+          "world_xy": [
+            6.0921,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            832.61,
+            317.66,
+            888.11,
+            365.23
+          ],
+          "world_xy": [
+            19.7778,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            840.38,
+            309.1,
+            880.34,
+            358.57
+          ],
+          "world_xy": [
+            19.7778,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 16,
+      "timestamp_sec": 1.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            606.06,
+            416.95,
+            640.23,
+            501.08
+          ],
+          "world_xy": [
+            11.5,
+            3.9877
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            337.54,
+            463.98,
+            372.64,
+            550.38
+          ],
+          "world_xy": [
+            4.0105,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            443.69,
+            372.46,
+            507.44,
+            427.1
+          ],
+          "world_xy": [
+            6.6579,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            452.62,
+            362.62,
+            498.51,
+            419.45
+          ],
+          "world_xy": [
+            6.6579,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            820.02,
+            317.66,
+            875.52,
+            365.23
+          ],
+          "world_xy": [
+            19.3333,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            827.79,
+            309.1,
+            867.75,
+            358.57
+          ],
+          "world_xy": [
+            19.3333,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 17,
+      "timestamp_sec": 1.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            606.27,
+            413.38,
+            640.19,
+            496.86
+          ],
+          "world_xy": [
+            11.5,
+            4.1138
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            339.79,
+            463.98,
+            374.89,
+            550.38
+          ],
+          "world_xy": [
+            4.0737,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            461.11,
+            372.46,
+            524.85,
+            427.1
+          ],
+          "world_xy": [
+            7.2237,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            470.03,
+            362.62,
+            515.93,
+            419.45
+          ],
+          "world_xy": [
+            7.2237,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            807.43,
+            317.66,
+            862.93,
+            365.23
+          ],
+          "world_xy": [
+            18.8889,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            815.2,
+            309.1,
+            855.16,
+            358.57
+          ],
+          "world_xy": [
+            18.8889,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 18,
+      "timestamp_sec": 1.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            606.48,
+            409.84,
+            640.14,
+            492.69
+          ],
+          "world_xy": [
+            11.5,
+            4.24
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            342.04,
+            463.98,
+            377.14,
+            550.38
+          ],
+          "world_xy": [
+            4.1368,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            478.52,
+            372.46,
+            542.27,
+            427.1
+          ],
+          "world_xy": [
+            7.7895,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            487.45,
+            362.62,
+            533.34,
+            419.45
+          ],
+          "world_xy": [
+            7.7895,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            794.84,
+            317.66,
+            850.33,
+            365.23
+          ],
+          "world_xy": [
+            18.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            802.61,
+            309.1,
+            842.56,
+            358.57
+          ],
+          "world_xy": [
+            18.4444,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 19,
+      "timestamp_sec": 1.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            606.69,
+            406.34,
+            640.09,
+            488.55
+          ],
+          "world_xy": [
+            11.5,
+            4.3662
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            344.29,
+            463.98,
+            379.39,
+            550.38
+          ],
+          "world_xy": [
+            4.2,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            495.94,
+            372.46,
+            559.68,
+            427.1
+          ],
+          "world_xy": [
+            8.3553,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            504.86,
+            362.62,
+            550.76,
+            419.45
+          ],
+          "world_xy": [
+            8.3553,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            782.24,
+            317.66,
+            837.74,
+            365.23
+          ],
+          "world_xy": [
+            18.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            790.01,
+            309.1,
+            829.97,
+            358.57
+          ],
+          "world_xy": [
+            18.0,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 20,
+      "timestamp_sec": 2.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            606.9,
+            402.87,
+            640.05,
+            484.46
+          ],
+          "world_xy": [
+            11.5,
+            4.4923
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            346.55,
+            463.98,
+            381.65,
+            550.38
+          ],
+          "world_xy": [
+            4.2632,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            513.35,
+            372.46,
+            577.1,
+            427.1
+          ],
+          "world_xy": [
+            8.9211,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            522.28,
+            362.62,
+            568.18,
+            419.45
+          ],
+          "world_xy": [
+            8.9211,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            769.65,
+            317.66,
+            825.15,
+            365.23
+          ],
+          "world_xy": [
+            17.5556,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            777.42,
+            309.1,
+            817.38,
+            358.57
+          ],
+          "world_xy": [
+            17.5556,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 21,
+      "timestamp_sec": 2.1,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            607.11,
+            399.43,
+            640.0,
+            480.41
+          ],
+          "world_xy": [
+            11.5,
+            4.6185
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            348.8,
+            463.98,
+            383.9,
+            550.38
+          ],
+          "world_xy": [
+            4.3263,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            530.77,
+            372.46,
+            594.52,
+            427.1
+          ],
+          "world_xy": [
+            9.4868,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            539.69,
+            362.62,
+            585.59,
+            419.45
+          ],
+          "world_xy": [
+            9.4868,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            757.06,
+            317.66,
+            812.56,
+            365.23
+          ],
+          "world_xy": [
+            17.1111,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            764.83,
+            309.1,
+            804.79,
+            358.57
+          ],
+          "world_xy": [
+            17.1111,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 22,
+      "timestamp_sec": 2.2,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            607.31,
+            396.03,
+            639.96,
+            476.39
+          ],
+          "world_xy": [
+            11.5,
+            4.7446
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            351.05,
+            463.98,
+            386.15,
+            550.38
+          ],
+          "world_xy": [
+            4.3895,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            548.19,
+            372.46,
+            611.93,
+            427.1
+          ],
+          "world_xy": [
+            10.0526,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            557.11,
+            362.62,
+            603.01,
+            419.45
+          ],
+          "world_xy": [
+            10.0526,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            744.47,
+            317.66,
+            799.97,
+            365.23
+          ],
+          "world_xy": [
+            16.6667,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            752.24,
+            309.1,
+            792.2,
+            358.57
+          ],
+          "world_xy": [
+            16.6667,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 23,
+      "timestamp_sec": 2.3,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            607.51,
+            392.66,
+            639.91,
+            472.42
+          ],
+          "world_xy": [
+            11.5,
+            4.8708
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            353.3,
+            463.98,
+            388.4,
+            550.38
+          ],
+          "world_xy": [
+            4.4526,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            565.6,
+            372.46,
+            629.35,
+            427.1
+          ],
+          "world_xy": [
+            10.6184,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            574.53,
+            362.62,
+            620.42,
+            419.45
+          ],
+          "world_xy": [
+            10.6184,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            731.88,
+            317.66,
+            787.37,
+            365.23
+          ],
+          "world_xy": [
+            16.2222,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            739.65,
+            309.1,
+            779.6,
+            358.57
+          ],
+          "world_xy": [
+            16.2222,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 24,
+      "timestamp_sec": 2.4,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            607.71,
+            389.32,
+            639.87,
+            468.48
+          ],
+          "world_xy": [
+            11.5,
+            4.9969
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            355.56,
+            463.98,
+            390.66,
+            550.38
+          ],
+          "world_xy": [
+            4.5158,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            583.02,
+            372.46,
+            646.76,
+            427.1
+          ],
+          "world_xy": [
+            11.1842,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            591.94,
+            362.62,
+            637.84,
+            419.45
+          ],
+          "world_xy": [
+            11.1842,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            719.28,
+            317.66,
+            774.78,
+            365.23
+          ],
+          "world_xy": [
+            15.7778,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            727.05,
+            309.1,
+            767.01,
+            358.57
+          ],
+          "world_xy": [
+            15.7778,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 25,
+      "timestamp_sec": 2.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            607.91,
+            386.01,
+            639.83,
+            464.58
+          ],
+          "world_xy": [
+            11.5,
+            5.1231
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            357.81,
+            463.98,
+            392.91,
+            550.38
+          ],
+          "world_xy": [
+            4.5789,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            600.43,
+            372.46,
+            664.18,
+            427.1
+          ],
+          "world_xy": [
+            11.75,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            609.36,
+            362.62,
+            655.25,
+            419.45
+          ],
+          "world_xy": [
+            11.75,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            706.69,
+            317.66,
+            762.19,
+            365.23
+          ],
+          "world_xy": [
+            15.3333,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            714.46,
+            309.1,
+            754.42,
+            358.57
+          ],
+          "world_xy": [
+            15.3333,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 26,
+      "timestamp_sec": 2.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            608.11,
+            382.74,
+            639.78,
+            460.72
+          ],
+          "world_xy": [
+            11.5,
+            5.2492
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            360.06,
+            463.98,
+            395.16,
+            550.38
+          ],
+          "world_xy": [
+            4.6421,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            617.85,
+            372.46,
+            681.59,
+            427.1
+          ],
+          "world_xy": [
+            12.3158,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            626.77,
+            362.62,
+            672.67,
+            419.45
+          ],
+          "world_xy": [
+            12.3158,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            694.1,
+            317.66,
+            749.6,
+            365.23
+          ],
+          "world_xy": [
+            14.8889,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            701.87,
+            309.1,
+            741.83,
+            358.57
+          ],
+          "world_xy": [
+            14.8889,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 27,
+      "timestamp_sec": 2.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            608.3,
+            379.5,
+            639.74,
+            456.89
+          ],
+          "world_xy": [
+            11.5,
+            5.3754
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            362.31,
+            463.98,
+            397.41,
+            550.38
+          ],
+          "world_xy": [
+            4.7053,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            635.26,
+            372.46,
+            699.01,
+            427.1
+          ],
+          "world_xy": [
+            12.8816,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            644.19,
+            362.62,
+            690.08,
+            419.45
+          ],
+          "world_xy": [
+            12.8816,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            681.51,
+            317.66,
+            737.01,
+            365.23
+          ],
+          "world_xy": [
+            14.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            689.28,
+            309.1,
+            729.24,
+            358.57
+          ],
+          "world_xy": [
+            14.4444,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 28,
+      "timestamp_sec": 2.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            608.49,
+            376.28,
+            639.7,
+            453.1
+          ],
+          "world_xy": [
+            11.5,
+            5.5015
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            364.56,
+            463.98,
+            399.66,
+            550.38
+          ],
+          "world_xy": [
+            4.7684,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            652.68,
+            372.46,
+            716.42,
+            427.1
+          ],
+          "world_xy": [
+            13.4474,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            661.6,
+            362.62,
+            707.5,
+            419.45
+          ],
+          "world_xy": [
+            13.4474,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            668.92,
+            317.66,
+            724.41,
+            365.23
+          ],
+          "world_xy": [
+            14.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            676.69,
+            309.1,
+            716.64,
+            358.57
+          ],
+          "world_xy": [
+            14.0,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 29,
+      "timestamp_sec": 2.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            608.68,
+            373.1,
+            639.66,
+            449.34
+          ],
+          "world_xy": [
+            11.5,
+            5.6277
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            366.82,
+            463.98,
+            401.92,
+            550.38
+          ],
+          "world_xy": [
+            4.8316,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            670.09,
+            372.46,
+            733.84,
+            427.1
+          ],
+          "world_xy": [
+            14.0132,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            679.02,
+            362.62,
+            724.92,
+            419.45
+          ],
+          "world_xy": [
+            14.0132,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            656.32,
+            317.66,
+            711.82,
+            365.23
+          ],
+          "world_xy": [
+            13.5556,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            664.09,
+            309.1,
+            704.05,
+            358.57
+          ],
+          "world_xy": [
+            13.5556,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 30,
+      "timestamp_sec": 3.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            608.87,
+            369.95,
+            639.61,
+            445.62
+          ],
+          "world_xy": [
+            11.5,
+            5.7538
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            369.07,
+            463.98,
+            404.17,
+            550.38
+          ],
+          "world_xy": [
+            4.8947,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            687.51,
+            372.46,
+            751.26,
+            427.1
+          ],
+          "world_xy": [
+            14.5789,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            696.43,
+            362.62,
+            742.33,
+            419.45
+          ],
+          "world_xy": [
+            14.5789,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            643.73,
+            317.66,
+            699.23,
+            365.23
+          ],
+          "world_xy": [
+            13.1111,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            651.5,
+            309.1,
+            691.46,
+            358.57
+          ],
+          "world_xy": [
+            13.1111,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 31,
+      "timestamp_sec": 3.1,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            609.06,
+            366.82,
+            639.57,
+            441.94
+          ],
+          "world_xy": [
+            11.5,
+            5.88
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            371.32,
+            463.98,
+            406.42,
+            550.38
+          ],
+          "world_xy": [
+            4.9579,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            704.92,
+            372.46,
+            768.67,
+            427.1
+          ],
+          "world_xy": [
+            15.1447,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            713.85,
+            362.62,
+            759.75,
+            419.45
+          ],
+          "world_xy": [
+            15.1447,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            631.14,
+            317.66,
+            686.64,
+            365.23
+          ],
+          "world_xy": [
+            12.6667,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            638.91,
+            309.1,
+            678.87,
+            358.57
+          ],
+          "world_xy": [
+            12.6667,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 32,
+      "timestamp_sec": 3.2,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            609.24,
+            363.73,
+            639.53,
+            438.28
+          ],
+          "world_xy": [
+            11.5,
+            6.0062
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            373.57,
+            463.98,
+            408.67,
+            550.38
+          ],
+          "world_xy": [
+            5.0211,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            722.34,
+            372.46,
+            786.09,
+            427.1
+          ],
+          "world_xy": [
+            15.7105,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            731.26,
+            362.62,
+            777.16,
+            419.45
+          ],
+          "world_xy": [
+            15.7105,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            618.55,
+            317.66,
+            674.04,
+            365.23
+          ],
+          "world_xy": [
+            12.2222,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            626.32,
+            309.1,
+            666.28,
+            358.57
+          ],
+          "world_xy": [
+            12.2222,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 33,
+      "timestamp_sec": 3.3,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            609.43,
+            360.66,
+            639.49,
+            434.67
+          ],
+          "world_xy": [
+            11.5,
+            6.1323
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            375.83,
+            463.98,
+            410.93,
+            550.38
+          ],
+          "world_xy": [
+            5.0842,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            739.76,
+            372.46,
+            803.5,
+            427.1
+          ],
+          "world_xy": [
+            16.2763,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            748.68,
+            362.62,
+            794.58,
+            419.45
+          ],
+          "world_xy": [
+            16.2763,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            605.96,
+            317.66,
+            661.45,
+            365.23
+          ],
+          "world_xy": [
+            11.7778,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            613.72,
+            309.1,
+            653.68,
+            358.57
+          ],
+          "world_xy": [
+            11.7778,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 34,
+      "timestamp_sec": 3.4,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            609.61,
+            357.62,
+            639.45,
+            431.08
+          ],
+          "world_xy": [
+            11.5,
+            6.2585
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            378.08,
+            463.98,
+            413.18,
+            550.38
+          ],
+          "world_xy": [
+            5.1474,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            757.17,
+            372.46,
+            820.92,
+            427.1
+          ],
+          "world_xy": [
+            16.8421,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            766.1,
+            362.62,
+            811.99,
+            419.45
+          ],
+          "world_xy": [
+            16.8421,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            593.36,
+            317.66,
+            648.86,
+            365.23
+          ],
+          "world_xy": [
+            11.3333,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            601.13,
+            309.1,
+            641.09,
+            358.57
+          ],
+          "world_xy": [
+            11.3333,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 35,
+      "timestamp_sec": 3.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            609.79,
+            354.61,
+            639.41,
+            427.53
+          ],
+          "world_xy": [
+            11.5,
+            6.3846
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            380.33,
+            463.98,
+            415.43,
+            550.38
+          ],
+          "world_xy": [
+            5.2105,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            774.59,
+            372.46,
+            838.33,
+            427.1
+          ],
+          "world_xy": [
+            17.4079,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            783.51,
+            362.62,
+            829.41,
+            419.45
+          ],
+          "world_xy": [
+            17.4079,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            580.77,
+            317.66,
+            636.27,
+            365.23
+          ],
+          "world_xy": [
+            10.8889,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            588.54,
+            309.1,
+            628.5,
+            358.57
+          ],
+          "world_xy": [
+            10.8889,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 36,
+      "timestamp_sec": 3.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            609.97,
+            351.62,
+            639.37,
+            424.01
+          ],
+          "world_xy": [
+            11.5,
+            6.5108
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            382.58,
+            463.98,
+            417.68,
+            550.38
+          ],
+          "world_xy": [
+            5.2737,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            792.0,
+            372.46,
+            855.75,
+            427.1
+          ],
+          "world_xy": [
+            17.9737,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            800.93,
+            362.62,
+            846.82,
+            419.45
+          ],
+          "world_xy": [
+            17.9737,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            568.18,
+            317.66,
+            623.68,
+            365.23
+          ],
+          "world_xy": [
+            10.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            575.95,
+            309.1,
+            615.91,
+            358.57
+          ],
+          "world_xy": [
+            10.4444,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 37,
+      "timestamp_sec": 3.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            610.15,
+            348.67,
+            639.33,
+            420.52
+          ],
+          "world_xy": [
+            11.5,
+            6.6369
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            384.84,
+            463.98,
+            419.94,
+            550.38
+          ],
+          "world_xy": [
+            5.3368,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            809.42,
+            372.46,
+            873.16,
+            427.1
+          ],
+          "world_xy": [
+            18.5395,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            818.34,
+            362.62,
+            864.24,
+            419.45
+          ],
+          "world_xy": [
+            18.5395,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            555.59,
+            317.66,
+            611.08,
+            365.23
+          ],
+          "world_xy": [
+            10.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            563.36,
+            309.1,
+            603.31,
+            358.57
+          ],
+          "world_xy": [
+            10.0,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 38,
+      "timestamp_sec": 3.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            610.32,
+            345.74,
+            639.3,
+            417.06
+          ],
+          "world_xy": [
+            11.5,
+            6.7631
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            387.09,
+            463.98,
+            422.19,
+            550.38
+          ],
+          "world_xy": [
+            5.4,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            826.83,
+            372.46,
+            890.58,
+            427.1
+          ],
+          "world_xy": [
+            19.1053,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            835.76,
+            362.62,
+            881.65,
+            419.45
+          ],
+          "world_xy": [
+            19.1053,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            542.99,
+            317.66,
+            598.49,
+            365.23
+          ],
+          "world_xy": [
+            9.5556,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            550.76,
+            309.1,
+            590.72,
+            358.57
+          ],
+          "world_xy": [
+            9.5556,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 39,
+      "timestamp_sec": 3.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            610.49,
+            342.83,
+            639.26,
+            413.63
+          ],
+          "world_xy": [
+            11.5,
+            6.8892
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            389.34,
+            463.98,
+            424.44,
+            550.38
+          ],
+          "world_xy": [
+            5.4632,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            844.25,
+            372.46,
+            907.99,
+            427.1
+          ],
+          "world_xy": [
+            19.6711,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            853.17,
+            362.62,
+            899.07,
+            419.45
+          ],
+          "world_xy": [
+            19.6711,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            530.4,
+            317.66,
+            585.9,
+            365.23
+          ],
+          "world_xy": [
+            9.1111,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            538.17,
+            309.1,
+            578.13,
+            358.57
+          ],
+          "world_xy": [
+            9.1111,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 40,
+      "timestamp_sec": 4.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            610.67,
+            339.95,
+            639.22,
+            410.24
+          ],
+          "world_xy": [
+            11.5,
+            7.0154
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            391.59,
+            463.98,
+            426.69,
+            550.38
+          ],
+          "world_xy": [
+            5.5263,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            861.66,
+            372.46,
+            925.41,
+            427.1
+          ],
+          "world_xy": [
+            20.2368,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            870.59,
+            362.62,
+            916.49,
+            419.45
+          ],
+          "world_xy": [
+            20.2368,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            517.81,
+            317.66,
+            573.31,
+            365.23
+          ],
+          "world_xy": [
+            8.6667,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            525.58,
+            309.1,
+            565.54,
+            358.57
+          ],
+          "world_xy": [
+            8.6667,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 41,
+      "timestamp_sec": 4.1,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            610.84,
+            337.1,
+            639.18,
+            406.87
+          ],
+          "world_xy": [
+            11.5,
+            7.1415
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            393.84,
+            463.98,
+            428.94,
+            550.38
+          ],
+          "world_xy": [
+            5.5895,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            879.08,
+            372.46,
+            942.83,
+            427.1
+          ],
+          "world_xy": [
+            20.8026,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            888.0,
+            362.62,
+            933.9,
+            419.45
+          ],
+          "world_xy": [
+            20.8026,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            505.22,
+            317.66,
+            560.72,
+            365.23
+          ],
+          "world_xy": [
+            8.2222,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            512.99,
+            309.1,
+            552.95,
+            358.57
+          ],
+          "world_xy": [
+            8.2222,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 42,
+      "timestamp_sec": 4.2,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.01,
+            334.27,
+            639.14,
+            403.53
+          ],
+          "world_xy": [
+            11.5,
+            7.2677
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            396.1,
+            463.98,
+            431.2,
+            550.38
+          ],
+          "world_xy": [
+            5.6526,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            896.5,
+            372.46,
+            960.24,
+            427.1
+          ],
+          "world_xy": [
+            21.3684,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            905.42,
+            362.62,
+            951.32,
+            419.45
+          ],
+          "world_xy": [
+            21.3684,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            492.63,
+            317.66,
+            548.12,
+            365.23
+          ],
+          "world_xy": [
+            7.7778,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            500.4,
+            309.1,
+            540.35,
+            358.57
+          ],
+          "world_xy": [
+            7.7778,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 43,
+      "timestamp_sec": 4.3,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.17,
+            331.47,
+            639.11,
+            400.23
+          ],
+          "world_xy": [
+            11.5,
+            7.3938
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            398.35,
+            463.98,
+            433.45,
+            550.38
+          ],
+          "world_xy": [
+            5.7158,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            913.91,
+            372.46,
+            977.66,
+            427.1
+          ],
+          "world_xy": [
+            21.9342,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            922.84,
+            362.62,
+            968.73,
+            419.45
+          ],
+          "world_xy": [
+            21.9342,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            480.03,
+            317.66,
+            535.53,
+            365.23
+          ],
+          "world_xy": [
+            7.3333,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            487.8,
+            309.1,
+            527.76,
+            358.57
+          ],
+          "world_xy": [
+            7.3333,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 44,
+      "timestamp_sec": 4.4,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.34,
+            328.69,
+            639.07,
+            396.95
+          ],
+          "world_xy": [
+            11.5,
+            7.52
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            400.6,
+            463.98,
+            435.7,
+            550.38
+          ],
+          "world_xy": [
+            5.7789,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 4,
+          "raw_class": "motorcycle",
+          "confidence": 0.91,
+          "bbox": [
+            931.33,
+            372.46,
+            995.07,
+            427.1
+          ],
+          "world_xy": [
+            22.5,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 5,
+          "raw_class": "person",
+          "confidence": 0.88,
+          "bbox": [
+            940.25,
+            362.62,
+            986.15,
+            419.45
+          ],
+          "world_xy": [
+            22.5,
+            6.4
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            467.44,
+            317.66,
+            522.94,
+            365.23
+          ],
+          "world_xy": [
+            6.8889,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            475.21,
+            309.1,
+            515.17,
+            358.57
+          ],
+          "world_xy": [
+            6.8889,
+            8.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 45,
+      "timestamp_sec": 4.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.51,
+            325.93,
+            639.04,
+            393.7
+          ],
+          "world_xy": [
+            11.5,
+            7.6462
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.75,
+            260.57,
+            672.5,
+            316.59
+          ],
+          "world_xy": [
+            12.8,
+            11.0
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            402.85,
+            463.98,
+            437.95,
+            550.38
+          ],
+          "world_xy": [
+            5.8421,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            454.85,
+            317.66,
+            510.35,
+            365.23
+          ],
+          "world_xy": [
+            6.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            462.62,
+            309.1,
+            502.58,
+            358.57
+          ],
+          "world_xy": [
+            6.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            881.28,
+            295.81,
+            985.91,
+            355.87
+          ],
+          "world_xy": [
+            22.5,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 46,
+      "timestamp_sec": 4.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.67,
+            323.2,
+            639.0,
+            390.48
+          ],
+          "world_xy": [
+            11.5,
+            7.7723
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.75,
+            263.22,
+            672.7,
+            319.71
+          ],
+          "world_xy": [
+            12.8,
+            10.8491
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            405.11,
+            463.98,
+            440.21,
+            550.38
+          ],
+          "world_xy": [
+            5.9053,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            442.26,
+            317.66,
+            497.76,
+            365.23
+          ],
+          "world_xy": [
+            6.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            450.03,
+            309.1,
+            489.99,
+            358.57
+          ],
+          "world_xy": [
+            6.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            869.54,
+            295.81,
+            974.16,
+            355.87
+          ],
+          "world_xy": [
+            22.08,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 47,
+      "timestamp_sec": 4.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.83,
+            320.5,
+            638.96,
+            387.28
+          ],
+          "world_xy": [
+            11.5,
+            7.8985
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.75,
+            265.9,
+            672.9,
+            322.87
+          ],
+          "world_xy": [
+            12.8,
+            10.6981
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            407.36,
+            463.98,
+            442.46,
+            550.38
+          ],
+          "world_xy": [
+            5.9684,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            429.67,
+            317.66,
+            485.16,
+            365.23
+          ],
+          "world_xy": [
+            5.5556,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            437.44,
+            309.1,
+            477.39,
+            358.57
+          ],
+          "world_xy": [
+            5.5556,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            857.8,
+            295.81,
+            962.42,
+            355.87
+          ],
+          "world_xy": [
+            21.66,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 48,
+      "timestamp_sec": 4.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            611.99,
+            317.81,
+            638.93,
+            384.12
+          ],
+          "world_xy": [
+            11.5,
+            8.0246
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.75,
+            268.6,
+            673.1,
+            326.05
+          ],
+          "world_xy": [
+            12.8,
+            10.5472
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            409.61,
+            463.98,
+            444.71,
+            550.38
+          ],
+          "world_xy": [
+            6.0316,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            417.07,
+            317.66,
+            472.57,
+            365.23
+          ],
+          "world_xy": [
+            5.1111,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            424.84,
+            309.1,
+            464.8,
+            358.57
+          ],
+          "world_xy": [
+            5.1111,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            846.05,
+            295.81,
+            950.68,
+            355.87
+          ],
+          "world_xy": [
+            21.24,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 49,
+      "timestamp_sec": 4.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            612.15,
+            315.15,
+            638.89,
+            380.98
+          ],
+          "world_xy": [
+            11.5,
+            8.1508
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.76,
+            271.32,
+            673.3,
+            329.27
+          ],
+          "world_xy": [
+            12.8,
+            10.3962
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            411.86,
+            463.98,
+            446.96,
+            550.38
+          ],
+          "world_xy": [
+            6.0947,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            404.48,
+            317.66,
+            459.98,
+            365.23
+          ],
+          "world_xy": [
+            4.6667,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            412.25,
+            309.1,
+            452.21,
+            358.57
+          ],
+          "world_xy": [
+            4.6667,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            834.31,
+            295.81,
+            938.93,
+            355.87
+          ],
+          "world_xy": [
+            20.82,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 50,
+      "timestamp_sec": 5.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            612.31,
+            312.51,
+            638.86,
+            377.86
+          ],
+          "world_xy": [
+            11.5,
+            8.2769
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.76,
+            274.07,
+            673.5,
+            332.51
+          ],
+          "world_xy": [
+            12.8,
+            10.2453
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            414.11,
+            463.98,
+            449.21,
+            550.38
+          ],
+          "world_xy": [
+            6.1579,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            391.89,
+            317.66,
+            447.39,
+            365.23
+          ],
+          "world_xy": [
+            4.2222,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            399.66,
+            309.1,
+            439.62,
+            358.57
+          ],
+          "world_xy": [
+            4.2222,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            822.56,
+            295.81,
+            927.19,
+            355.87
+          ],
+          "world_xy": [
+            20.4,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 51,
+      "timestamp_sec": 5.1,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            612.47,
+            309.9,
+            638.82,
+            374.78
+          ],
+          "world_xy": [
+            11.5,
+            8.4031
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.76,
+            276.85,
+            673.71,
+            335.79
+          ],
+          "world_xy": [
+            12.8,
+            10.0943
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            416.37,
+            463.98,
+            451.47,
+            550.38
+          ],
+          "world_xy": [
+            6.2211,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            379.3,
+            317.66,
+            434.8,
+            365.23
+          ],
+          "world_xy": [
+            3.7778,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            387.07,
+            309.1,
+            427.03,
+            358.57
+          ],
+          "world_xy": [
+            3.7778,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            810.82,
+            295.81,
+            915.44,
+            355.87
+          ],
+          "world_xy": [
+            19.98,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 52,
+      "timestamp_sec": 5.2,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            612.62,
+            307.3,
+            638.79,
+            371.72
+          ],
+          "world_xy": [
+            11.5,
+            8.5292
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.76,
+            279.65,
+            673.91,
+            339.1
+          ],
+          "world_xy": [
+            12.8,
+            9.9434
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            418.62,
+            463.98,
+            453.72,
+            550.38
+          ],
+          "world_xy": [
+            6.2842,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            366.71,
+            317.66,
+            422.2,
+            365.23
+          ],
+          "world_xy": [
+            3.3333,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            374.48,
+            309.1,
+            414.43,
+            358.57
+          ],
+          "world_xy": [
+            3.3333,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            799.08,
+            295.81,
+            903.7,
+            355.87
+          ],
+          "world_xy": [
+            19.56,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 53,
+      "timestamp_sec": 5.3,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            612.78,
+            304.73,
+            638.76,
+            368.68
+          ],
+          "world_xy": [
+            11.5,
+            8.6554
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.77,
+            282.48,
+            674.12,
+            342.44
+          ],
+          "world_xy": [
+            12.8,
+            9.7925
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            420.87,
+            463.98,
+            455.97,
+            550.38
+          ],
+          "world_xy": [
+            6.3474,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            354.11,
+            317.66,
+            409.61,
+            365.23
+          ],
+          "world_xy": [
+            2.8889,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            361.88,
+            309.1,
+            401.84,
+            358.57
+          ],
+          "world_xy": [
+            2.8889,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            787.33,
+            295.81,
+            891.96,
+            355.87
+          ],
+          "world_xy": [
+            19.14,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 54,
+      "timestamp_sec": 5.4,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            612.93,
+            302.18,
+            638.72,
+            365.67
+          ],
+          "world_xy": [
+            11.5,
+            8.7815
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.77,
+            285.34,
+            674.33,
+            345.81
+          ],
+          "world_xy": [
+            12.8,
+            9.6415
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            423.12,
+            463.98,
+            458.22,
+            550.38
+          ],
+          "world_xy": [
+            6.4105,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            341.52,
+            317.66,
+            397.02,
+            365.23
+          ],
+          "world_xy": [
+            2.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            349.29,
+            309.1,
+            389.25,
+            358.57
+          ],
+          "world_xy": [
+            2.4444,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            775.59,
+            295.81,
+            880.21,
+            355.87
+          ],
+          "world_xy": [
+            18.72,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 55,
+      "timestamp_sec": 5.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.08,
+            299.65,
+            638.69,
+            362.69
+          ],
+          "world_xy": [
+            11.5,
+            8.9077
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.77,
+            288.23,
+            674.55,
+            349.22
+          ],
+          "world_xy": [
+            12.8,
+            9.4906
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            425.38,
+            463.98,
+            460.48,
+            550.38
+          ],
+          "world_xy": [
+            6.4737,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 6,
+          "raw_class": "motorcycle",
+          "confidence": 0.9,
+          "bbox": [
+            328.93,
+            317.66,
+            384.43,
+            365.23
+          ],
+          "world_xy": [
+            2.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 7,
+          "raw_class": "person",
+          "confidence": 0.87,
+          "bbox": [
+            336.7,
+            309.1,
+            376.66,
+            358.57
+          ],
+          "world_xy": [
+            2.0,
+            8.8
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            267.99,
+            403.57,
+            336.42,
+            462.22
+          ],
+          "world_xy": [
+            1.5,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            277.57,
+            393.01,
+            326.84,
+            454.01
+          ],
+          "world_xy": [
+            1.5,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            763.85,
+            295.81,
+            868.47,
+            355.87
+          ],
+          "world_xy": [
+            18.3,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 56,
+      "timestamp_sec": 5.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.23,
+            297.14,
+            638.66,
+            359.73
+          ],
+          "world_xy": [
+            11.5,
+            9.0338
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.77,
+            291.15,
+            674.76,
+            352.66
+          ],
+          "world_xy": [
+            12.8,
+            9.3396
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            427.63,
+            463.98,
+            462.73,
+            550.38
+          ],
+          "world_xy": [
+            6.5368,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            284.48,
+            403.57,
+            352.91,
+            462.22
+          ],
+          "world_xy": [
+            2.0125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            294.06,
+            393.01,
+            343.33,
+            454.01
+          ],
+          "world_xy": [
+            2.0125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            752.1,
+            295.81,
+            856.72,
+            355.87
+          ],
+          "world_xy": [
+            17.88,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 57,
+      "timestamp_sec": 5.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.38,
+            294.65,
+            638.62,
+            356.79
+          ],
+          "world_xy": [
+            11.5,
+            9.16
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.78,
+            294.09,
+            674.98,
+            356.13
+          ],
+          "world_xy": [
+            12.8,
+            9.1887
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            429.88,
+            463.98,
+            464.98,
+            550.38
+          ],
+          "world_xy": [
+            6.6,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            300.96,
+            403.57,
+            369.39,
+            462.22
+          ],
+          "world_xy": [
+            2.525,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            310.54,
+            393.01,
+            359.81,
+            454.01
+          ],
+          "world_xy": [
+            2.525,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            740.36,
+            295.81,
+            844.98,
+            355.87
+          ],
+          "world_xy": [
+            17.46,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 58,
+      "timestamp_sec": 5.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.53,
+            292.19,
+            638.59,
+            353.88
+          ],
+          "world_xy": [
+            11.5,
+            9.2862
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.78,
+            297.06,
+            675.2,
+            359.64
+          ],
+          "world_xy": [
+            12.8,
+            9.0377
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            432.13,
+            463.98,
+            467.23,
+            550.38
+          ],
+          "world_xy": [
+            6.6632,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            317.45,
+            403.57,
+            385.88,
+            462.22
+          ],
+          "world_xy": [
+            3.0375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            327.03,
+            393.01,
+            376.3,
+            454.01
+          ],
+          "world_xy": [
+            3.0375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            728.61,
+            295.81,
+            833.24,
+            355.87
+          ],
+          "world_xy": [
+            17.04,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 59,
+      "timestamp_sec": 5.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.67,
+            289.74,
+            638.56,
+            351.0
+          ],
+          "world_xy": [
+            11.5,
+            9.4123
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.78,
+            300.07,
+            675.42,
+            363.18
+          ],
+          "world_xy": [
+            12.8,
+            8.8868
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            434.39,
+            463.98,
+            469.49,
+            550.38
+          ],
+          "world_xy": [
+            6.7263,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            333.94,
+            403.57,
+            402.37,
+            462.22
+          ],
+          "world_xy": [
+            3.55,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            343.52,
+            393.01,
+            392.79,
+            454.01
+          ],
+          "world_xy": [
+            3.55,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            716.87,
+            295.81,
+            821.49,
+            355.87
+          ],
+          "world_xy": [
+            16.62,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 60,
+      "timestamp_sec": 6.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.82,
+            287.31,
+            638.53,
+            348.13
+          ],
+          "world_xy": [
+            11.5,
+            9.5385
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.78,
+            303.1,
+            675.64,
+            366.76
+          ],
+          "world_xy": [
+            12.8,
+            8.7358
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            436.64,
+            463.98,
+            471.74,
+            550.38
+          ],
+          "world_xy": [
+            6.7895,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            350.43,
+            403.57,
+            418.86,
+            462.22
+          ],
+          "world_xy": [
+            4.0625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            360.01,
+            393.01,
+            409.28,
+            454.01
+          ],
+          "world_xy": [
+            4.0625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            705.13,
+            295.81,
+            809.75,
+            355.87
+          ],
+          "world_xy": [
+            16.2,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 61,
+      "timestamp_sec": 6.1,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            613.96,
+            284.9,
+            638.49,
+            345.29
+          ],
+          "world_xy": [
+            11.5,
+            9.6646
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.79,
+            306.16,
+            675.87,
+            370.37
+          ],
+          "world_xy": [
+            12.8,
+            8.5849
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            438.89,
+            463.98,
+            473.99,
+            550.38
+          ],
+          "world_xy": [
+            6.8526,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            366.91,
+            403.57,
+            435.34,
+            462.22
+          ],
+          "world_xy": [
+            4.575,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            376.49,
+            393.01,
+            425.76,
+            454.01
+          ],
+          "world_xy": [
+            4.575,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            693.38,
+            295.81,
+            798.01,
+            355.87
+          ],
+          "world_xy": [
+            15.78,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 62,
+      "timestamp_sec": 6.2,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.11,
+            282.52,
+            638.46,
+            342.47
+          ],
+          "world_xy": [
+            11.5,
+            9.7908
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.79,
+            309.26,
+            676.1,
+            374.02
+          ],
+          "world_xy": [
+            12.8,
+            8.434
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            441.14,
+            463.98,
+            476.24,
+            550.38
+          ],
+          "world_xy": [
+            6.9158,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            383.4,
+            403.57,
+            451.83,
+            462.22
+          ],
+          "world_xy": [
+            5.0875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            392.98,
+            393.01,
+            442.25,
+            454.01
+          ],
+          "world_xy": [
+            5.0875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            681.64,
+            295.81,
+            786.26,
+            355.87
+          ],
+          "world_xy": [
+            15.36,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 63,
+      "timestamp_sec": 6.3,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.25,
+            280.15,
+            638.43,
+            339.68
+          ],
+          "world_xy": [
+            11.5,
+            9.9169
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.79,
+            312.39,
+            676.33,
+            377.71
+          ],
+          "world_xy": [
+            12.8,
+            8.283
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            443.39,
+            463.98,
+            478.49,
+            550.38
+          ],
+          "world_xy": [
+            6.9789,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            399.89,
+            403.57,
+            468.32,
+            462.22
+          ],
+          "world_xy": [
+            5.6,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            409.47,
+            393.01,
+            458.74,
+            454.01
+          ],
+          "world_xy": [
+            5.6,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            669.9,
+            295.81,
+            774.52,
+            355.87
+          ],
+          "world_xy": [
+            14.94,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 64,
+      "timestamp_sec": 6.4,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.39,
+            277.8,
+            638.4,
+            336.91
+          ],
+          "world_xy": [
+            11.5,
+            10.0431
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.79,
+            315.54,
+            676.56,
+            381.44
+          ],
+          "world_xy": [
+            12.8,
+            8.1321
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            445.65,
+            463.98,
+            480.75,
+            550.38
+          ],
+          "world_xy": [
+            7.0421,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            416.38,
+            403.57,
+            484.81,
+            462.22
+          ],
+          "world_xy": [
+            6.1125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            425.96,
+            393.01,
+            475.23,
+            454.01
+          ],
+          "world_xy": [
+            6.1125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            658.15,
+            295.81,
+            762.77,
+            355.87
+          ],
+          "world_xy": [
+            14.52,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 65,
+      "timestamp_sec": 6.5,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.53,
+            275.47,
+            638.37,
+            334.16
+          ],
+          "world_xy": [
+            11.5,
+            10.1692
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.8,
+            318.73,
+            676.8,
+            385.2
+          ],
+          "world_xy": [
+            12.8,
+            7.9811
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            447.9,
+            463.98,
+            483.0,
+            550.38
+          ],
+          "world_xy": [
+            7.1053,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            432.87,
+            403.57,
+            501.29,
+            462.22
+          ],
+          "world_xy": [
+            6.625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            442.45,
+            393.01,
+            491.71,
+            454.01
+          ],
+          "world_xy": [
+            6.625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            646.41,
+            295.81,
+            751.03,
+            355.87
+          ],
+          "world_xy": [
+            14.1,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 66,
+      "timestamp_sec": 6.6,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.67,
+            273.16,
+            638.34,
+            331.43
+          ],
+          "world_xy": [
+            11.5,
+            10.2954
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.8,
+            321.96,
+            677.04,
+            389.01
+          ],
+          "world_xy": [
+            12.8,
+            7.8302
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            450.15,
+            463.98,
+            485.25,
+            550.38
+          ],
+          "world_xy": [
+            7.1684,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            449.35,
+            403.57,
+            517.78,
+            462.22
+          ],
+          "world_xy": [
+            7.1375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            458.93,
+            393.01,
+            508.2,
+            454.01
+          ],
+          "world_xy": [
+            7.1375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            634.66,
+            295.81,
+            739.29,
+            355.87
+          ],
+          "world_xy": [
+            13.68,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 67,
+      "timestamp_sec": 6.7,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.8,
+            270.86,
+            638.31,
+            328.72
+          ],
+          "world_xy": [
+            11.5,
+            10.4215
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.8,
+            325.22,
+            677.28,
+            392.85
+          ],
+          "world_xy": [
+            12.8,
+            7.6792
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            452.4,
+            463.98,
+            487.5,
+            550.38
+          ],
+          "world_xy": [
+            7.2316,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            465.84,
+            403.57,
+            534.27,
+            462.22
+          ],
+          "world_xy": [
+            7.65,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            475.42,
+            393.01,
+            524.69,
+            454.01
+          ],
+          "world_xy": [
+            7.65,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            622.92,
+            295.81,
+            727.54,
+            355.87
+          ],
+          "world_xy": [
+            13.26,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 68,
+      "timestamp_sec": 6.8,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            614.94,
+            268.59,
+            638.28,
+            326.04
+          ],
+          "world_xy": [
+            11.5,
+            10.5477
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.8,
+            328.51,
+            677.52,
+            396.73
+          ],
+          "world_xy": [
+            12.8,
+            7.5283
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            454.66,
+            463.98,
+            489.76,
+            550.38
+          ],
+          "world_xy": [
+            7.2947,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            482.33,
+            403.57,
+            550.76,
+            462.22
+          ],
+          "world_xy": [
+            8.1625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            491.91,
+            393.01,
+            541.18,
+            454.01
+          ],
+          "world_xy": [
+            8.1625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            611.18,
+            295.81,
+            715.8,
+            355.87
+          ],
+          "world_xy": [
+            12.84,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 69,
+      "timestamp_sec": 6.9,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            615.07,
+            266.33,
+            638.25,
+            323.38
+          ],
+          "world_xy": [
+            11.5,
+            10.6738
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.81,
+            331.83,
+            677.77,
+            400.66
+          ],
+          "world_xy": [
+            12.8,
+            7.3774
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            456.91,
+            463.98,
+            492.01,
+            550.38
+          ],
+          "world_xy": [
+            7.3579,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            498.82,
+            403.57,
+            567.25,
+            462.22
+          ],
+          "world_xy": [
+            8.675,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            508.4,
+            393.01,
+            557.67,
+            454.01
+          ],
+          "world_xy": [
+            8.675,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            599.43,
+            295.81,
+            704.06,
+            355.87
+          ],
+          "world_xy": [
+            12.42,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 70,
+      "timestamp_sec": 7.0,
+      "detections": [
+        {
+          "actor_id": 1,
+          "raw_class": "person",
+          "confidence": 0.92,
+          "bbox": [
+            615.21,
+            264.09,
+            638.22,
+            320.73
+          ],
+          "world_xy": [
+            11.5,
+            10.8
+          ]
+        },
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.81,
+            335.19,
+            678.02,
+            404.62
+          ],
+          "world_xy": [
+            12.8,
+            7.2264
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            459.16,
+            463.98,
+            494.26,
+            550.38
+          ],
+          "world_xy": [
+            7.4211,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            515.3,
+            403.57,
+            583.73,
+            462.22
+          ],
+          "world_xy": [
+            9.1875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            524.88,
+            393.01,
+            574.15,
+            454.01
+          ],
+          "world_xy": [
+            9.1875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            587.69,
+            295.81,
+            692.31,
+            355.87
+          ],
+          "world_xy": [
+            12.0,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 71,
+      "timestamp_sec": 7.1,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.81,
+            338.59,
+            678.27,
+            408.63
+          ],
+          "world_xy": [
+            12.8,
+            7.0755
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            461.41,
+            463.98,
+            496.51,
+            550.38
+          ],
+          "world_xy": [
+            7.4842,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            531.79,
+            403.57,
+            600.22,
+            462.22
+          ],
+          "world_xy": [
+            9.7,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            541.37,
+            393.01,
+            590.64,
+            454.01
+          ],
+          "world_xy": [
+            9.7,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            575.94,
+            295.81,
+            680.57,
+            355.87
+          ],
+          "world_xy": [
+            11.58,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 72,
+      "timestamp_sec": 7.2,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.82,
+            342.02,
+            678.52,
+            412.68
+          ],
+          "world_xy": [
+            12.8,
+            6.9245
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            463.66,
+            463.98,
+            498.76,
+            550.38
+          ],
+          "world_xy": [
+            7.5474,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            548.28,
+            403.57,
+            616.71,
+            462.22
+          ],
+          "world_xy": [
+            10.2125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            557.86,
+            393.01,
+            607.13,
+            454.01
+          ],
+          "world_xy": [
+            10.2125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            564.2,
+            295.81,
+            668.82,
+            355.87
+          ],
+          "world_xy": [
+            11.16,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 73,
+      "timestamp_sec": 7.3,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.82,
+            345.49,
+            678.78,
+            416.77
+          ],
+          "world_xy": [
+            12.8,
+            6.7736
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            465.92,
+            463.98,
+            501.02,
+            550.38
+          ],
+          "world_xy": [
+            7.6105,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            564.77,
+            403.57,
+            633.2,
+            462.22
+          ],
+          "world_xy": [
+            10.725,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            574.35,
+            393.01,
+            623.62,
+            454.01
+          ],
+          "world_xy": [
+            10.725,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            552.46,
+            295.81,
+            657.08,
+            355.87
+          ],
+          "world_xy": [
+            10.74,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 74,
+      "timestamp_sec": 7.4,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.82,
+            349.0,
+            679.04,
+            420.91
+          ],
+          "world_xy": [
+            12.8,
+            6.6226
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            468.17,
+            463.98,
+            503.27,
+            550.38
+          ],
+          "world_xy": [
+            7.6737,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            581.25,
+            403.57,
+            649.68,
+            462.22
+          ],
+          "world_xy": [
+            11.2375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            590.83,
+            393.01,
+            640.1,
+            454.01
+          ],
+          "world_xy": [
+            11.2375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            540.71,
+            295.81,
+            645.34,
+            355.87
+          ],
+          "world_xy": [
+            10.32,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 75,
+      "timestamp_sec": 7.5,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.83,
+            352.55,
+            679.3,
+            425.09
+          ],
+          "world_xy": [
+            12.8,
+            6.4717
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            470.42,
+            463.98,
+            505.52,
+            550.38
+          ],
+          "world_xy": [
+            7.7368,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            597.74,
+            403.57,
+            666.17,
+            462.22
+          ],
+          "world_xy": [
+            11.75,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            607.32,
+            393.01,
+            656.59,
+            454.01
+          ],
+          "world_xy": [
+            11.75,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            528.97,
+            295.81,
+            633.59,
+            355.87
+          ],
+          "world_xy": [
+            9.9,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 76,
+      "timestamp_sec": 7.6,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.83,
+            356.13,
+            679.56,
+            429.32
+          ],
+          "world_xy": [
+            12.8,
+            6.3208
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            472.67,
+            463.98,
+            507.77,
+            550.38
+          ],
+          "world_xy": [
+            7.8,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            614.23,
+            403.57,
+            682.66,
+            462.22
+          ],
+          "world_xy": [
+            12.2625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            623.81,
+            393.01,
+            673.08,
+            454.01
+          ],
+          "world_xy": [
+            12.2625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            517.23,
+            295.81,
+            621.85,
+            355.87
+          ],
+          "world_xy": [
+            9.48,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 77,
+      "timestamp_sec": 7.7,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.83,
+            359.75,
+            679.83,
+            433.6
+          ],
+          "world_xy": [
+            12.8,
+            6.1698
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            474.93,
+            463.98,
+            510.03,
+            550.38
+          ],
+          "world_xy": [
+            7.8632,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            630.72,
+            403.57,
+            699.15,
+            462.22
+          ],
+          "world_xy": [
+            12.775,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            640.3,
+            393.01,
+            689.57,
+            454.01
+          ],
+          "world_xy": [
+            12.775,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            505.48,
+            295.81,
+            610.1,
+            355.87
+          ],
+          "world_xy": [
+            9.06,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 78,
+      "timestamp_sec": 7.8,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.83,
+            363.42,
+            680.1,
+            437.92
+          ],
+          "world_xy": [
+            12.8,
+            6.0189
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            477.18,
+            463.98,
+            512.28,
+            550.38
+          ],
+          "world_xy": [
+            7.9263,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            647.21,
+            403.57,
+            715.63,
+            462.22
+          ],
+          "world_xy": [
+            13.2875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            656.79,
+            393.01,
+            706.05,
+            454.01
+          ],
+          "world_xy": [
+            13.2875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            493.74,
+            295.81,
+            598.36,
+            355.87
+          ],
+          "world_xy": [
+            8.64,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 79,
+      "timestamp_sec": 7.9,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.84,
+            367.12,
+            680.37,
+            442.29
+          ],
+          "world_xy": [
+            12.8,
+            5.8679
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            479.43,
+            463.98,
+            514.53,
+            550.38
+          ],
+          "world_xy": [
+            7.9895,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            663.69,
+            403.57,
+            732.12,
+            462.22
+          ],
+          "world_xy": [
+            13.8,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            673.27,
+            393.01,
+            722.54,
+            454.01
+          ],
+          "world_xy": [
+            13.8,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            481.99,
+            295.81,
+            586.62,
+            355.87
+          ],
+          "world_xy": [
+            8.22,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 80,
+      "timestamp_sec": 8.0,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.84,
+            370.86,
+            680.65,
+            446.71
+          ],
+          "world_xy": [
+            12.8,
+            5.717
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            481.68,
+            463.98,
+            516.78,
+            550.38
+          ],
+          "world_xy": [
+            8.0526,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            680.18,
+            403.57,
+            748.61,
+            462.22
+          ],
+          "world_xy": [
+            14.3125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            689.76,
+            393.01,
+            739.03,
+            454.01
+          ],
+          "world_xy": [
+            14.3125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            470.25,
+            295.81,
+            574.87,
+            355.87
+          ],
+          "world_xy": [
+            7.8,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 81,
+      "timestamp_sec": 8.1,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.84,
+            374.65,
+            680.93,
+            451.17
+          ],
+          "world_xy": [
+            12.8,
+            5.566
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            483.94,
+            463.98,
+            519.04,
+            550.38
+          ],
+          "world_xy": [
+            8.1158,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            696.67,
+            403.57,
+            765.1,
+            462.22
+          ],
+          "world_xy": [
+            14.825,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            706.25,
+            393.01,
+            755.52,
+            454.01
+          ],
+          "world_xy": [
+            14.825,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            458.51,
+            295.81,
+            563.13,
+            355.87
+          ],
+          "world_xy": [
+            7.38,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 82,
+      "timestamp_sec": 8.2,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.85,
+            378.48,
+            681.21,
+            455.69
+          ],
+          "world_xy": [
+            12.8,
+            5.4151
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            486.19,
+            463.98,
+            521.29,
+            550.38
+          ],
+          "world_xy": [
+            8.1789,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            713.16,
+            403.57,
+            781.59,
+            462.22
+          ],
+          "world_xy": [
+            15.3375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            722.74,
+            393.01,
+            772.01,
+            454.01
+          ],
+          "world_xy": [
+            15.3375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            446.76,
+            295.81,
+            551.39,
+            355.87
+          ],
+          "world_xy": [
+            6.96,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 83,
+      "timestamp_sec": 8.3,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.85,
+            382.35,
+            681.5,
+            460.26
+          ],
+          "world_xy": [
+            12.8,
+            5.2642
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            488.44,
+            463.98,
+            523.54,
+            550.38
+          ],
+          "world_xy": [
+            8.2421,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            729.64,
+            403.57,
+            798.07,
+            462.22
+          ],
+          "world_xy": [
+            15.85,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            739.22,
+            393.01,
+            788.49,
+            454.01
+          ],
+          "world_xy": [
+            15.85,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            435.02,
+            295.81,
+            539.64,
+            355.87
+          ],
+          "world_xy": [
+            6.54,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 84,
+      "timestamp_sec": 8.4,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.85,
+            386.27,
+            681.79,
+            464.88
+          ],
+          "world_xy": [
+            12.8,
+            5.1132
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            490.69,
+            463.98,
+            525.79,
+            550.38
+          ],
+          "world_xy": [
+            8.3053,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            746.13,
+            403.57,
+            814.56,
+            462.22
+          ],
+          "world_xy": [
+            16.3625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            755.71,
+            393.01,
+            804.98,
+            454.01
+          ],
+          "world_xy": [
+            16.3625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            423.28,
+            295.81,
+            527.9,
+            355.87
+          ],
+          "world_xy": [
+            6.12,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 85,
+      "timestamp_sec": 8.5,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.86,
+            390.23,
+            682.08,
+            469.56
+          ],
+          "world_xy": [
+            12.8,
+            4.9623
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            492.94,
+            463.98,
+            528.04,
+            550.38
+          ],
+          "world_xy": [
+            8.3684,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            762.62,
+            403.57,
+            831.05,
+            462.22
+          ],
+          "world_xy": [
+            16.875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            772.2,
+            393.01,
+            821.47,
+            454.01
+          ],
+          "world_xy": [
+            16.875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            411.53,
+            295.81,
+            516.15,
+            355.87
+          ],
+          "world_xy": [
+            5.7,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 86,
+      "timestamp_sec": 8.6,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.86,
+            394.24,
+            682.38,
+            474.29
+          ],
+          "world_xy": [
+            12.8,
+            4.8113
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            495.2,
+            463.98,
+            530.3,
+            550.38
+          ],
+          "world_xy": [
+            8.4316,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            779.11,
+            403.57,
+            847.54,
+            462.22
+          ],
+          "world_xy": [
+            17.3875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            788.69,
+            393.01,
+            837.96,
+            454.01
+          ],
+          "world_xy": [
+            17.3875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            399.79,
+            295.81,
+            504.41,
+            355.87
+          ],
+          "world_xy": [
+            5.28,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 87,
+      "timestamp_sec": 8.7,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.86,
+            398.3,
+            682.68,
+            479.07
+          ],
+          "world_xy": [
+            12.8,
+            4.6604
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            497.45,
+            463.98,
+            532.55,
+            550.38
+          ],
+          "world_xy": [
+            8.4947,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            795.6,
+            403.57,
+            864.02,
+            462.22
+          ],
+          "world_xy": [
+            17.9,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            805.18,
+            393.01,
+            854.44,
+            454.01
+          ],
+          "world_xy": [
+            17.9,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            388.04,
+            295.81,
+            492.67,
+            355.87
+          ],
+          "world_xy": [
+            4.86,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 88,
+      "timestamp_sec": 8.8,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.87,
+            402.4,
+            682.98,
+            483.91
+          ],
+          "world_xy": [
+            12.8,
+            4.5094
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            499.7,
+            463.98,
+            534.8,
+            550.38
+          ],
+          "world_xy": [
+            8.5579,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            812.08,
+            403.57,
+            880.51,
+            462.22
+          ],
+          "world_xy": [
+            18.4125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            821.66,
+            393.01,
+            870.93,
+            454.01
+          ],
+          "world_xy": [
+            18.4125,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            376.3,
+            295.81,
+            480.92,
+            355.87
+          ],
+          "world_xy": [
+            4.44,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 89,
+      "timestamp_sec": 8.9,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.87,
+            406.55,
+            683.29,
+            488.8
+          ],
+          "world_xy": [
+            12.8,
+            4.3585
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            501.95,
+            463.98,
+            537.05,
+            550.38
+          ],
+          "world_xy": [
+            8.6211,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            828.57,
+            403.57,
+            897.0,
+            462.22
+          ],
+          "world_xy": [
+            18.925,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            838.15,
+            393.01,
+            887.42,
+            454.01
+          ],
+          "world_xy": [
+            18.925,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            364.56,
+            295.81,
+            469.18,
+            355.87
+          ],
+          "world_xy": [
+            4.02,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 90,
+      "timestamp_sec": 9.0,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.87,
+            410.75,
+            683.6,
+            493.76
+          ],
+          "world_xy": [
+            12.8,
+            4.2075
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            504.21,
+            463.98,
+            539.31,
+            550.38
+          ],
+          "world_xy": [
+            8.6842,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            845.06,
+            403.57,
+            913.49,
+            462.22
+          ],
+          "world_xy": [
+            19.4375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            854.64,
+            393.01,
+            903.91,
+            454.01
+          ],
+          "world_xy": [
+            19.4375,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            352.81,
+            295.81,
+            457.44,
+            355.87
+          ],
+          "world_xy": [
+            3.6,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 91,
+      "timestamp_sec": 9.1,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.88,
+            414.99,
+            683.91,
+            498.77
+          ],
+          "world_xy": [
+            12.8,
+            4.0566
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            506.46,
+            463.98,
+            541.56,
+            550.38
+          ],
+          "world_xy": [
+            8.7474,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            861.55,
+            403.57,
+            929.98,
+            462.22
+          ],
+          "world_xy": [
+            19.95,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            871.13,
+            393.01,
+            920.4,
+            454.01
+          ],
+          "world_xy": [
+            19.95,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            341.07,
+            295.81,
+            445.69,
+            355.87
+          ],
+          "world_xy": [
+            3.18,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 92,
+      "timestamp_sec": 9.2,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.88,
+            419.29,
+            684.23,
+            503.84
+          ],
+          "world_xy": [
+            12.8,
+            3.9057
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            508.71,
+            463.98,
+            543.81,
+            550.38
+          ],
+          "world_xy": [
+            8.8105,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            878.03,
+            403.57,
+            946.46,
+            462.22
+          ],
+          "world_xy": [
+            20.4625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            887.61,
+            393.01,
+            936.88,
+            454.01
+          ],
+          "world_xy": [
+            20.4625,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            329.32,
+            295.81,
+            433.95,
+            355.87
+          ],
+          "world_xy": [
+            2.76,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 93,
+      "timestamp_sec": 9.3,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.88,
+            423.64,
+            684.55,
+            508.97
+          ],
+          "world_xy": [
+            12.8,
+            3.7547
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            510.96,
+            463.98,
+            546.06,
+            550.38
+          ],
+          "world_xy": [
+            8.8737,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            894.52,
+            403.57,
+            962.95,
+            462.22
+          ],
+          "world_xy": [
+            20.975,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            904.1,
+            393.01,
+            953.37,
+            454.01
+          ],
+          "world_xy": [
+            20.975,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            317.58,
+            295.81,
+            422.2,
+            355.87
+          ],
+          "world_xy": [
+            2.34,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 94,
+      "timestamp_sec": 9.4,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            649.89,
+            428.05,
+            684.88,
+            514.17
+          ],
+          "world_xy": [
+            12.8,
+            3.6038
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            513.21,
+            463.98,
+            548.31,
+            550.38
+          ],
+          "world_xy": [
+            8.9368,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            911.01,
+            403.57,
+            979.44,
+            462.22
+          ],
+          "world_xy": [
+            21.4875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            920.59,
+            393.01,
+            969.86,
+            454.01
+          ],
+          "world_xy": [
+            21.4875,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            305.84,
+            295.81,
+            410.46,
+            355.87
+          ],
+          "world_xy": [
+            1.92,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 95,
+      "timestamp_sec": 9.5,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            650.0,
+            433.03,
+            685.1,
+            519.43
+          ],
+          "world_xy": [
+            12.8,
+            3.4528
+          ]
+        },
+        {
+          "actor_id": 3,
+          "raw_class": "person",
+          "confidence": 0.89,
+          "bbox": [
+            515.47,
+            463.98,
+            550.57,
+            550.38
+          ],
+          "world_xy": [
+            9.0,
+            2.6
+          ]
+        },
+        {
+          "actor_id": 8,
+          "raw_class": "motorcycle",
+          "confidence": 0.88,
+          "bbox": [
+            927.5,
+            403.57,
+            995.93,
+            462.22
+          ],
+          "world_xy": [
+            22.0,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 9,
+          "raw_class": "person",
+          "confidence": 0.86,
+          "bbox": [
+            937.08,
+            393.01,
+            986.35,
+            454.01
+          ],
+          "world_xy": [
+            22.0,
+            5.2
+          ]
+        },
+        {
+          "actor_id": 10,
+          "raw_class": "car",
+          "confidence": 0.92,
+          "bbox": [
+            294.09,
+            295.81,
+            398.72,
+            355.87
+          ],
+          "world_xy": [
+            1.5,
+            9.2
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 96,
+      "timestamp_sec": 9.6,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            650.17,
+            438.35,
+            685.27,
+            524.75
+          ],
+          "world_xy": [
+            12.8,
+            3.3019
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 97,
+      "timestamp_sec": 9.7,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            650.34,
+            443.74,
+            685.44,
+            530.14
+          ],
+          "world_xy": [
+            12.8,
+            3.1509
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 98,
+      "timestamp_sec": 9.8,
+      "detections": [
+        {
+          "actor_id": 2,
+          "raw_class": "person",
+          "confidence": 0.9,
+          "bbox": [
+            650.51,
+            449.19,
+            685.61,
+            535.59
+          ],
+          "world_xy": [
+            12.8,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_idx": 99,
+      "timestamp_sec": 9.9,
+      "detections": []
+    }
+  ]
+}

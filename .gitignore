@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+backend/.venv/
+.venv/
+venv/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Database & local runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+data/uploads/*
+!data/uploads/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+models/*.pt
+models/*.onnx
+!models/README.md
+
+# Environment
+.env
+.env.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+node_modules/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.local
+dist/
+build/
+*.pt
+*.onnx
+*.zip
+*.mp4
+*.avi
+*.mov
+*.db
+*.sqlite
+*.sqlite3

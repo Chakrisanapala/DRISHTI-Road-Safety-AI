@@ -1,0 +1,11 @@
+scenario_name,expected_near_miss,expected_risk,drishti_detected_near_miss,drishti_top_risk,baseline_flagged,tracks_count,events_count,est_min_ttc_sec,gt_ttc_sec,ttc_abs_error_sec,est_min_pet_sec,gt_pet_sec,pet_abs_error_sec,processing_time_ms,rss_mb
+safe_pedestrian_crossing,False,None,False,None,False,3,0,,,,,5.231,,101.69,125.2
+dangerous_motorcycle_pedestrian_crossing,True,Critical,True,Critical,True,3,1,0.0,,,0.0,0.0,0.0,197.17,125.22
+two_road_users_moving_apart,False,None,False,None,True,3,0,,,,,,,154.8,125.24
+parallel_movement,False,None,False,None,True,3,0,,,,,,,167.37,125.24
+stationary_pedestrian,False,None,False,None,True,3,0,,,,,,,105.95,125.24
+simultaneous_conflict_zone_occupancy,True,Critical,True,Critical,True,3,1,0.0,,,0.0,0.0,0.0,126.85,125.24
+temporary_tracking_loss,True,Critical,True,Critical,True,4,3,0.0,,,0.0,,,147.59,125.24
+multiple_motorcycles_and_pedestrians,True,Critical,True,Critical,True,10,12,0.0,,,0.0,,,571.69,125.41
+low_confidence_observations,False,Insufficient evidence,False,Insufficient evidence,True,3,1,0.0,,,0.0,,,124.25,125.41
+invalid_calibration,False,Insufficient evidence,False,Insufficient evidence,False,3,1,,,,,,,58.61,125.41

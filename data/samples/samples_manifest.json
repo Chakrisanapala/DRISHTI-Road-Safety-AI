@@ -1,0 +1,20 @@
+[
+  {
+    "id": "real_sample_queens_crosswalk",
+    "title": "Cars turning left against Walk signal, Northern Boulevard at 33rd Street, Queens, New York",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cars_turning_left_against_Walk_signal%2C_Northern_Boulevard_at_33rd_Street%2C_Queens%2C_New_York.webm",
+    "filename": "queens_crosswalk_sample.webm",
+    "mp4_name": "queens_crosswalk_sample.mp4",
+    "license": "CC BY-SA 4.0",
+    "author": "Minh Nguyen",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cars_turning_left_against_Walk_signal,_Northern_Boulevard_at_33rd_Street,_Queens,_New_York.webm",
+    "include_in_repo": true,
+    "local_path": "D:\\Desktop\\IIT\\DRISHTI\\data\\samples\\queens_crosswalk_sample.mp4",
+    "thumbnail_path": "D:\\Desktop\\IIT\\DRISHTI\\data\\samples\\real_sample_queens_crosswalk_thumb.jpg",
+    "width": 640,
+    "height": 360,
+    "fps": 30.0,
+    "duration_sec": 12.833,
+    "file_size_bytes": 1027150
+  }
+]
